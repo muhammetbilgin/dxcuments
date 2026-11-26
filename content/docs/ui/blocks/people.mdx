@@ -1,0 +1,42 @@
+---
+title: People
+description: Realtime actions hero with a walking crowd, plant signals, and reply arcs.
+---
+
+Full-bleed hero: a crowd walks past, a shop-floor signal pops over one person, a module drafts the follow-up, the action flies along an arc, and the teammate replies. Depends on `motion`. Open Peeps assets load from a public bucket.
+
+## Preview
+
+<BlockPreview className="[&>div]:p-0">
+  <PeopleDemo />
+</BlockPreview>
+
+## Install
+
+<InstallCommand name="people" />
+
+Requires `motion`.
+
+## Manual Installation
+
+Copy the files into your project when you prefer not to use the CLI.
+
+<ManualInstall name="people" />
+
+## Usage
+
+```tsx
+import ColdEmailCrowdHero from '@/components/ui/people'
+
+export function Example() {
+  return <ColdEmailCrowdHero brand="DX" />
+}
+```
+
+## Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `brand` | `string` | `"DX"` | Product name in the nav and lead copy |
+| `data` | `Reach[]` | built-in signals | Signal / module line / reply sequences |
+| `className` | `string` | `""` | Extra classes on the root |

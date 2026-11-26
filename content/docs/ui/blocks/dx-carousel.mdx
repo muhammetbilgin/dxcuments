@@ -1,0 +1,52 @@
+---
+title: Agent Scan Carousel
+description: Spreadsheets drift through a scanner and come out as the digital app.
+---
+
+Workbooks move right to left through a glowing scanner. Right of the line each card is still the spreadsheet — stop logs, scrap sheets, shift plans. Left of it those rows are the app, and the beam counts what came back: man-hours, token gain, throughput. Drag to fling the stream, or use the arrow keys. Self-contained: React is the only dependency. Card images load from a public catalog, and the default type loads from Google Fonts.
+
+## Preview
+
+<BlockPreview className="[&>div]:p-0">
+  <DxCarouselDemo />
+</BlockPreview>
+
+## Install
+
+<InstallCommand name="dx-carousel" />
+
+## Manual Installation
+
+Copy the files into your project when you prefer not to use the CLI.
+
+<ManualInstall name="dx-carousel" />
+
+## Usage
+
+```tsx
+import AgentScanCarousel from '@/components/ui/dx-carousel'
+
+export function Example() {
+  return <AgentScanCarousel />
+}
+```
+
+## Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `cards` | `AgentScanCard[]` | built-in cases | Each card has `sheet` (workbook, right of the beam), `face` (app, left of the beam), `gain`, optional `unit`, `metric`, and `label` |
+| `eyebrow` | `string` | `"DX"` | Small label above the title |
+| `title` | `string` | `"Excels evolve."` | First line of the heading |
+| `titleItalic` | `string` | `"Into the app."` | Italic second line of the heading |
+| `description` | `string` | built-in copy | Paragraph beside the heading |
+| `ctaLabel` | `string` | `"See the apps"` | Button label. Empty hides the button |
+| `ctaHref` | `string` | `"#cases"` | Button destination |
+| `counterLabel` | `string` | `"Gain"` | Label above the scanner pill |
+| `speed` | `number` | `48` | Drift speed in pixels per second at full size |
+| `accent` | `string` | `"#d8fc3b"` | Beam, particles, and counter pill |
+| `ctaColor` | `string` | `"#2f4fff"` | Button fill |
+| `height` | `string` | `"max(100svh, 900px)"` | Root height. Use a definite length; percentages collapse without a height chain |
+| `imageBase` | `string` | catalog host | Where the card pictures live |
+| `fontHref` | `string \| null` | Google Fonts stylesheet | Stylesheet URL, or `null` to bring your own fonts |
+| `className` | `string` | — | Extra classes on the root |

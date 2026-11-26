@@ -1,0 +1,47 @@
+---
+title: Platform Showcase
+description: Isometric plant scene with a platform pyramid, an office, and a seat line.
+---
+
+Data sources feed a platform pyramid. An office and a seat line sit beside it. Hover the pyramid and its layers spring apart. The red button on the line raises an alarm and stops the belt.
+
+## Preview
+
+<BlockPreview className="[&>div]:p-0">
+  <PlatformShowcaseDemo />
+</BlockPreview>
+
+## Install
+
+<InstallCommand name="platform-showcase" />
+
+## Manual Installation
+
+Copy the files into your project when you prefer not to use the CLI.
+
+<ManualInstall name="platform-showcase" />
+
+## Usage
+
+```tsx
+import { PlatformShowcase } from '@/components/ui/platform-showcase'
+
+export function Example() {
+  return (
+    <div className="h-[40rem]">
+      <PlatformShowcase />
+    </div>
+  )
+}
+```
+
+## Props
+
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `boot` | `boolean` | `false` | Bring each zone online in sequence |
+| `pulse` | `number` | `0` | Each increase speeds every flow for a moment |
+| `logo` | `ReactNode` | placeholder mark | SVG children drawn in a 24×24 space; use `currentColor` |
+| `eyebrow` | `string` | `"Digital transformation platform"` | Small label at the top left |
+| `title` | `string` | `"Every plant, project and data source. One platform."` | Heading under the eyebrow |
+| `className` | `string` | `""` | Extra classes on the root |

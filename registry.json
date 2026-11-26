@@ -62,15 +62,39 @@
       "title": "Empty State",
       "description": "Dashed empty-state panel with optional icon cluster and action.",
       "dependencies": ["lucide-react"],
-      "registryDependencies": [
-        "utils",
-        "https://ui.shadcn.com/r/button.json"
-      ],
+      "registryDependencies": ["utils", "https://ui.shadcn.com/r/button.json"],
       "files": [
         {
           "path": "registry/ui/empty-state.tsx",
           "type": "registry:ui",
           "target": "components/ui/empty-state.tsx"
+        }
+      ]
+    },
+    {
+      "name": "people",
+      "type": "registry:ui",
+      "title": "People",
+      "description": "Realtime actions hero: crowd walks past, a plant signal pops, a module drafts follow-up, action arcs out, teammate replies.",
+      "dependencies": ["motion"],
+      "files": [
+        {
+          "path": "registry/ui/people.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/people.tsx"
+        }
+      ]
+    },
+    {
+      "name": "platform-showcase",
+      "type": "registry:ui",
+      "title": "Platform Showcase",
+      "description": "Isometric plant scene: data sources feed a platform pyramid, an office, and a seat line. Hover the pyramid to open its layers.",
+      "files": [
+        {
+          "path": "registry/ui/PlatformShowcase.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/platform-showcase.tsx"
         }
       ]
     },
@@ -162,6 +186,19 @@
       ]
     },
     {
+      "name": "dx-carousel",
+      "type": "registry:ui",
+      "title": "Agent Scan Carousel",
+      "description": "Spreadsheets drift through a scanner and come out as the digital app, counting man-hours, token gain, and throughput.",
+      "files": [
+        {
+          "path": "registry/ui/dx-carousel.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/dx-carousel.tsx"
+        }
+      ]
+    },
+    {
       "name": "date-range-picker",
       "type": "registry:ui",
       "title": "Date Range Picker",
@@ -182,12 +219,7 @@
       "title": "JSON Explorer",
       "description": "Searchable JSON tree with expand/collapse, path copy, and keyboard navigation.",
       "dependencies": ["lucide-react", "motion"],
-      "registryDependencies": [
-        "utils",
-        "https://ui.shadcn.com/r/button.json",
-        "https://ui.shadcn.com/r/tooltip.json",
-        "https://ui.shadcn.com/r/input-group.json"
-      ],
+      "registryDependencies": ["utils", "https://ui.shadcn.com/r/button.json", "https://ui.shadcn.com/r/tooltip.json", "https://ui.shadcn.com/r/input-group.json"],
       "files": [
         {
           "path": "registry/ui/json-explorer.tsx",
@@ -215,13 +247,7 @@
       "type": "registry:ui",
       "title": "Responsive Dialog",
       "description": "Dialog on desktop, drawer on mobile.",
-      "registryDependencies": [
-        "utils",
-        "use-is-desktop",
-        "https://ui.shadcn.com/r/button.json",
-        "https://ui.shadcn.com/r/dialog.json",
-        "https://ui.shadcn.com/r/drawer.json"
-      ],
+      "registryDependencies": ["utils", "use-is-desktop", "https://ui.shadcn.com/r/button.json", "https://ui.shadcn.com/r/dialog.json", "https://ui.shadcn.com/r/drawer.json"],
       "files": [
         {
           "path": "registry/ui/responsive-dialog.tsx",

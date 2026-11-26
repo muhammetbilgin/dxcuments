@@ -35,6 +35,12 @@ const NOTES: Record<string, string> = {
     'Requires lucide-react, motion, and shadcn button, tooltip, and input-group.',
   'diogonal-marquee-carousel':
     'Default export is DiagonalMarqueeCarousel. Filename keeps the diogonal spelling.',
+  'dx-carousel':
+    'Default export is AgentScanCarousel. No npm dependencies. Built-in cards are mock workbooks that the scanner turns into the app faces. The beam counts man-hours, token gain, and throughput. Card images load from a public catalog; set fontHref to null to skip the Google Fonts stylesheet.',
+  people:
+    'Requires motion. Default export is ColdEmailCrowdHero. Realtime plant-action copy; Open Peeps SVGs load from a public bucket.',
+  'platform-showcase':
+    'No extra dependencies. Named export is PlatformShowcase. The scene fills its parent; give the parent a height.',
   'responsive-dialog':
     'Requires use-is-desktop plus shadcn button, dialog, and drawer.',
   'use-debounce': 'Also install use-debounce-fn and its dependencies.',
